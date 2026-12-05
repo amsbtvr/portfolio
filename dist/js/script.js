@@ -27,9 +27,9 @@ window.onscroll = function () {
 
 //close nav-bar
 window.addEventListener('click', function (e) {
-    if (e.target != hamburger && e.target != navMenu) {
+    if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) {
         hamburger.classList.remove('hamburger-active');
-        navMenu.classList.toggle('hidden');
+        navMenu.classList.add('hidden');
     }
 });
 
